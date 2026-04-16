@@ -1,0 +1,1 @@
+g++ bouncingBall.cpp -o practice.out -lGL -lGLU -lglut 
